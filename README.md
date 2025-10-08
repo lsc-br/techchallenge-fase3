@@ -22,3 +22,6 @@ Para utilizar o Foundation Model Open Source escolhido, foi necessário criar um
 #### RM: rm364591
 
 ### Link do Colab:  https://colab.research.google.com/drive/1b8L6198zOsqsh29BAIebJXdwPGZRevFV?usp=sharing
+
+
+OBS: Devido ao tamanho dos `trn.json` não consegui fazer upload no github. Apenas do código que filtra e no notebook do colab
